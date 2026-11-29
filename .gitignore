@@ -1,0 +1,5 @@
+# build outputs
+mt
+mt.new
+*.o
+__pycache__/

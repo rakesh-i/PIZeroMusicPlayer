@@ -1,0 +1,20 @@
+[Unit]
+Description=OLED MP3 Player
+# pigpiod: buttons. bluetooth: headphones. user@1000: rakesh's PipeWire session
+# (started at boot because lingering is enabled for rakesh).
+Wants=pigpiod.service bluetooth.service user@1000.service
+# Restart together with pigpiod, otherwise the button callbacks are lost.
+BindsTo=pigpiod.service
+After=pigpiod.service bluetooth.service user@1000.service
+
+[Service]
+ExecStart=/home/rakesh/mt
+WorkingDirectory=/home/rakesh
+# Root is needed for the OLED (bcm2835) library; mpg123 and pactl are
+# started as rakesh by the player itself.
+User=root
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
