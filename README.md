@@ -4,6 +4,19 @@ A standalone MP3 player for a **Raspberry Pi Zero W** with a 128×64 SSD1306 OLE
 
 It plays every `.mp3` under `~/Music` through PipeWire and has on-screen menus for picking songs, Bluetooth headphones and the audio output.
 
+<table>
+  <tr>
+    <td align="center"><img src="images/now-playing.jpg" width="240" alt="Now-playing screen: song title, progress bar, elapsed and total time, pause icon, track 1/13"></td>
+    <td align="center"><img src="images/song-list.jpg" width="240" alt="Song list menu with the Shuffle toggle and the playing song highlighted"></td>
+    <td align="center"><img src="images/bluetooth-menu.jpg" width="240" alt="Bluetooth menu: Scan for devices, paired OnePlus Nord Buds, Wi-Fi toggle"></td>
+  </tr>
+  <tr>
+    <td align="center">Now playing</td>
+    <td align="center">Song list (key 9)</td>
+    <td align="center">Bluetooth menu (key 1)</td>
+  </tr>
+</table>
+
 ## Hardware
 
 | Part | Connection |
